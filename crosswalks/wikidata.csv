@@ -644,7 +644,7 @@ Q388731,o-u0k-travys~ytransportsvalléedejoux~yverdon~ste~croixystec,operator,Tr
 Q39052431,o-9mu-orangecountytransportationauthority,operator,Orange County Transportation Authority,f-9mu-orangecountytransportationauthority;f-octa~rt,false,https://en.wikipedia.org/wiki/OC_Streetcar
 Q393786,o-agilis,operator,agilis,f-delfi~de,true,https://en.wikipedia.org/wiki/Agilis
 Q39429087,o-rebus~rostock,operator,rebus Regionalbus Rostock,f-delfi~de,true,
-Q3965367,o-c23-soundtransit,operator,Sound Transit,f-c22-piercetransit~soundtransit;f-c23-metrokingcounty;f-c23-soundtransit;f-c29-communitytransit;f-soundtransit~rt,true,https://en.wikipedia.org/wiki/Sound_Transit
+Q3965367,o-c23-soundtransit,operator,Sound Transit,f-c22-piercetransit~soundtransit;f-c23-metrokingcounty;f-c23-soundtransit;f-c29-communitytransit;f-c29-communitytransit~rt;f-kingcountymetro~rt;f-piercetransit~rt;f-soundtransit~piercetransit~rt~alerts;f-soundtransit~rt,true,https://en.wikipedia.org/wiki/Sound_Transit
 Q3997783,o-u0nme-trasportipubbliciluganesisa,operator,Trasporti Pubblici Luganesi,f-u0-switzerland;f-u0-switzerland~rt;f-u0-switzerland~rt~alerts,true,https://en.wikipedia.org/wiki/Trasporti_Pubblici_Luganesi
 Q40209345,o-oseth~thessaloniki~gr,operator,Οργανισμός Συγκοινωνιακού Έργου Θεσσαλονίκης - Thessaloniki Transport Authority,f-oseth~thessaloniki~gr,true,https://en.wikipedia.org/wiki/Thessaloniki_Transport_Authority
 Q406683,o-dr5x2-jfkairtrain,operator,JFK Airtrain,f-dr5x2-jfkairtrain,true,https://en.wikipedia.org/wiki/AirTrain_JFK
